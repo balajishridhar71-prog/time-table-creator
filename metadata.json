@@ -1,0 +1,6 @@
+{
+  "name": "SchedulRank",
+  "description": "Priority and hierarchy-based academic timetable creator with multi-format workload import, smart slot picking, conflict-free auto-building, and print-ready institutional exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
